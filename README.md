@@ -1,6 +1,6 @@
 # Mario Platformer
 
-A platformer programmed in Processing, loosely based on Nintendo's Super Mario Bros.
+Platformer programmed in Processing, loosely based on Nintendo's Super Mario Bros.
 
 Click **[here](https://josephpri.github.io/Mario-Platformer/)** to play it in the browser (via GitHub Pages).
 
