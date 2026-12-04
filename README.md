@@ -5,7 +5,7 @@ A platformer programmed in Processing, loosely based on Nintendo's Super Mario B
 Click **[here](https://josephpri.github.io/Mario-Platformer/)** to play it in the browser (via GitHub Pages).
 
 <p align="center">
-  <img src="docs/screenshots/gameplay.gif" alt="Gameplay" width="480">
+  <img src="docs/screenshots/gameplay.gif" alt="Gameplay" width="400">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Click **[here](https://josephpri.github.io/Mario-Platformer/)** to play it in th
 - **Image-based level loading:** the level is drawn as a small pixel image, and each pixel's colour becomes a tile or enemy. Neighbouring pixels decide which edge texture to use, so a new level is just a new image.
 
 <p align="center">
-  <img src="docs/screenshots/level-map.png" alt="The level's map image (top) and the level it builds (bottom)" width="600">
+  <img src="docs/screenshots/level-map.png" alt="The level's map image (left) and the level it builds (right)" width="100%">
 </p>
 
 > ## Web version
